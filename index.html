@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TX Clean Worx, LLC | Professional Pressure Washing</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --primary: #0056b3; /* Power Wash Blue */
+    --primary-light: #f0f7ff;
+    --primary-mid: #004494;
+    --gold: #f59e0b;
+    --dark: #1e293b;
+    --text: #334155;
+    --muted: #64748b;
+    --bg: #f8fafc;
+    --white: #ffffff;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid #e2e8f0;
+    z-index: 100;
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 70px;
+  }
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    text-decoration: none;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text);
+  }
+  .nav-cta {
+    background: var(--primary);
+    color: white !important;
+    padding: 0.6rem 1.25rem;
+    border-radius: 4px;
+    text-decoration: none;
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-top: 70px;
+  }
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 6% 8%;
+    background: var(--white);
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--primary);
+    margin-bottom: 1.5rem;
+  }
+  .hero-tag::before { content: ''; width: 24px; height: 2px; background: var(--primary); }
+  
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--dark);
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 em { font-style: italic; color: var(--primary); }
+  
+  .hero p {
+    font-size: 1.1rem;
+    color: var(--muted);
+    margin-bottom: 2.5rem;
+    max-width: 450px;
+  }
+  .hero-btns { display: flex; gap: 1rem; }
+  .btn-primary {
+    background: var(--primary);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 500;
+  }
+  .btn-outline {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+
+  .hero-right {
+    background: linear-gradient(135deg, #0056b3, #002d5e);
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .hero-card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 2.5rem;
+    border-radius: 8px;
+    color: white;
+    max-width: 380px;
+  }
+
+  /* REVIEWS */
+  .reviews { padding: 6rem 8%; background: var(--white); }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem; text-align: center; margin-bottom: 3rem;
+  }
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+  .review-card {
+    background: var(--bg);
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+  }
+  .stars { color: var(--gold); margin-bottom: 1rem; }
+  .review-text { font-style: italic; font-size: 0.95rem; margin-bottom: 1.5rem; }
+  .reviewer { font-weight: 600; font-size: 0.9rem; }
+
+  /* CONTACT */
+  .contact { padding: 6rem 8%; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
+  .info-item { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
+
+  /* BANNER */
+  .claim-banner {
+    background: var(--dark); color: white; text-align: center;
+    padding: 1rem; font-size: 0.85rem;
+  }
+  .claim-banner a { color: #94a3b8; }
+
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-right { display: none; }
+    .contact { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="claim-banner">
+  Built for TX Clean Worx, LLC — <a href="mailto:hello@fire4biz.com">Claim this site for $249</a>
+</div>
+
+<nav>
+  <div class="nav-logo">TX Clean Worx</div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="tel:+18329723066" class="nav-cta">Call +1 832-972-3066</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">Professional Pressure Washing · Texas Owned</div>
+    <h1>Restore your home's <em>curb appeal</em> today.</h1>
+    <p>Premium pressure washing services for driveways, siding, and patios. We use professional-grade equipment to blast away years of grime.</p>
+    <div class="hero-btns">
+      <a href="tel:+18329723066" class="btn-primary">Get a Fast Quote</a>
+      <a href="#reviews" class="btn-outline">Customer Stories</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Our driveway looks brand new again. Fast service and very professional. Highly recommend TX Clean Worx!"</p>
+      <div class="reviewer">— Sarah M., Katy TX</div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <h2 class="section-title">What Your Neighbors Are Saying</h2>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"I couldn't believe the difference on my back patio. All the Texas mildew is gone. They were punctual and left everything spotless."</p>
+      <div class="reviewer">— David R.</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Hardworking crew. They took their time on the siding of my house and it honestly looks like it was just repainted. Best value in the area."</p>
+      <div class="reviewer">— Michael T.</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Great communication from start to finish. They gave me a fair quote over the phone and showed up right on time. Five stars!"</p>
+      <div class="reviewer">— Jessica W.</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div>
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin-bottom: 1.5rem;">Contact Us</h2>
+    <div class="info-item">
+      <div class="icon" style="font-size: 1.5rem;">📞</div>
+      <div>
+        <p style="font-size: 0.8rem; color: var(--muted); text-transform: uppercase;">Direct Line</p>
+        <p style="font-weight: 600;">+1 832-972-3066</p>
+      </div>
+    </div>
+    <div class="info-item">
+      <div class="icon" style="font-size: 1.5rem;">🕒</div>
+      <div>
+        <p style="font-size: 0.8rem; color: var(--muted); text-transform: uppercase;">Business Hours</p>
+        <p style="font-weight: 600;">Open until 6:00 PM</p>
+      </div>
+    </div>
+  </div>
+  <div style="background: var(--white); padding: 2.5rem; border-radius: 8px; border: 1px solid #e2e8f0; text-align: center;">
+    <h3 style="margin-bottom: 1rem;">Ready for a refresh?</h3>
+    <p style="margin-bottom: 2rem; color: var(--muted);">Call or text us now for a free, no-obligation estimate.</p>
+    <a href="tel:+18329723066" class="btn-primary" style="display: block;">Call +1 832-972-3066</a>
+  </div>
+</section>
+
+<footer style="background: var(--dark); color: white; padding: 3rem 8%; text-align: center;">
+  <p>© 2026 TX Clean Worx, LLC</p>
+  <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 1rem;">Professional Pressure Washing Services</p>
+</footer>
+
+</body>
+</html>
